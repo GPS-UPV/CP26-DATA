@@ -14,7 +14,6 @@ Both data files contain the following columns:
 
 'n_jobs': $|J|$  
 'n_machines': $|M|$  
-'num_nodes': $|V|$  
 'node_x_col0_min': $E_d^{min}$  
 'node_x_col0_max': $E_d^{max}$  
 'node_x_col0_mean': $E_d^{mean}$  
@@ -79,16 +78,11 @@ Both data files contain the following columns:
 'betweenness_gini': $\mathcal{B}_{gini}$  
 'makespan_min': $C_{min}$  
 'makespan_range': $C_{range}$  
-'energy_sum_min': $\mathcal{E_{sum}^{min}}$  
-'energy_sum_range': $\mathcal{E_{sum}^{range}}$  
 'operation_cost_mean': $\mathcal{O}_cost^{mean}$  
 'operation_cost_std': $\mathcal{O}_cost^{range}$  
 'makespan_lb_job_sum': $\underline{C}_{\max}^{\,\mathrm{J}}$  
 'makespan_lb_machine_sum': $\underline{C}_{\max}^{\,\mathrm{M}}$  
 'makespan_lb_meanload': $\underline{C}_{\max}^{\,\mathrm{load}}$  
-'energy_min_mean': $\mathcal{E_{min}^{mean}}$  
-'energy_avg_mean': $\mathcal{E_{avg}^{mean}}$  
-'energy_max_mean': $\mathcal{E_{max}^{mean}}$  
 'num_op_nodes': $|\mathcal{O}|$  
 'complexity_supervised_0_1': $\mathcal{P}$
 
@@ -121,8 +115,6 @@ The next columns can be seen in the file named all_features_and_shap.csv:
 'gap_abs': absolute optimality gap, objective - objective_bound 
 'gap_rel': relative optimality gap, gap_abs/objective  
 'makespan': $C$ 
-'energy': $\mathcal{E}$  
-'mk_plus_en_eq_objective': boolean value indicating whether $C$ + $\mathcal{E}$ is equal to objective  
 'n_jobs_inferred': $|J|$  
 'n_machines_inferred': $|M|$  
 'start_time_len': $|J|$  
@@ -150,7 +142,6 @@ The next columns can be seen in the file named all_features_and_shap.csv:
 'evaluatedHalfReifiedConstraints': number of half-reifed constraints evaluated during solving.  
 'boolVariables_runtime': number of boolean variables created durinf¡g solving.  
 'parsed_makespan': $C$ extracted from metadata  
-'parsed_energy': $\mathcal{E}$ extracted from metadata  
 'parsed_objective': obtective extracted from metadata. 
 'parsed_obj_matches_objective': boolean indicating whether the solver's objective matched the parsed one  
 'checker_len': number of checked performed by the solution checker  
